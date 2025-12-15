@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Rock Style - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos personalizados para o banner e seções */
+        .hero-banner {
+            background: url('img/banner.jpg') no-repeat center center;
+            background-size: cover;
+            height: 70vh; /* Altura do banner */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Estilo para tornar o fundo do carousel mais visível */
+        .carousel-item {
+            background-color: #343a40; /* Cor escura para contrastar */
+            padding: 4rem 1rem;
+        }
+
+        /* Cor de fundo customizada (exemplo: preto com texto branco) */
+        .bg-rock {
+            background-color: #1a1a1a !important;
+        }
+
+        .text-rock-light {
+            color: #f8f9fa !important;
+        }
+
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo.png" alt="Logo Barbearia" width="30" height="30" class="d-inline-block align-text-top">
+                    Barbearia Rock Style
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre">Sobre Nós</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicos">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary" tabindex="0">
+        <section id="home" class="hero-banner mb-5 mt-5">
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <h1 class="display-3 fw-bold">Seu Estilo, Nossa Arte.</h1>
+                        <p class="lead mb-4">Onde o clássico encontra o moderno, ao som de um bom rock'n'roll.</p>
+                        <a href="#contato" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold" role="button">AGENDE SEU HORÁRIO!</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section-padding bg-rock text-rock-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 text-center">
+                        <h2 class="display-5 fw-bold mb-4">💈 A Barbearia Rock Style</h2>
+                        <p class="lead">
+                            Fundada em 2020, a Rock Style não é apenas uma barbearia, é uma experiência.
+                            Com um ambiente que remete aos grandes clássicos do rock, oferecemos cortes
+                            tradicionais e modernos, além de um serviço de barba impecável. Nossa proposta
+                            é unir a precisão da barbearia clássica com a atitude e o estilo do rock.
+                            Entre, relaxe e saia com um visual que reflete sua personalidade.
+                        </p>
+                        <img src="img/about_us.jpg" class="img-fluid rounded shadow-lg mt-4" alt="Interior da Barbearia" style="max-height: 400px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="text-center display-5 fw-bold mb-5">✂️ Nossos Serviços</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    
+                    <div class="col">
+                        <div class="card h-100 shadow">
+                            <img src="img/servico_corte.jpg" class="card-img-top" alt="Corte de Cabelo" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Corte Clássico/Moderno</h5>
+                                <p class="card-text">Técnicas precisas para o visual que você deseja, seja um fade ousado ou um corte social elegante.</p>
+                                <p class="text-primary fw-bold">R$ 60,00</p>
+                                <a href="#contato" class="btn btn-outline-dark">Agendar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 shadow">
+                            <img src="img/servico_barba.jpg" class="card-img-top" alt="Barba" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Barba Terapia</h5>
+                                <p class="card-text">Toalhas quentes, óleos essenciais e o navalhete perfeito para uma barba desenhada e relaxante.</p>
+                                <p class="text-primary fw-bold">R$ 50,00</p>
+                                <a href="#contato" class="btn btn-outline-dark">Agendar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100 shadow">
+                            <img src="img/servico_hidratacao.jpg" class="card-img-top" alt="Hidratação Capilar" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Hidratação Capilar</h5>
+                                <p class="card-text">Restaure a vitalidade dos seus fios com nossos tratamentos profissionais de hidratação e reconstrução.</p>
+                                <p class="text-primary fw-bold">R$ 35,00</p>
+                                <a href="#contato" class="btn btn-outline-dark">Agendar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section-padding bg-dark text-white">
+            <div class="container">
+                <h2 class="text-center display-5 fw-bold mb-5">🎤 O Que Dizem Nossos Clientes</h2>
+                
+                <div id="depoimentosCarousel" class="carousel slide" data-bs-ride="carousel">
+                    
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#depoimentosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#depoimentosCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#depoimentosCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <div class="carousel-inner text-center">
+                        
+                        <div class="carousel-item active">
+                            <p class="lead fst-italic">"O melhor corte que já fiz! O ambiente é incrível, a trilha sonora fantástica e o serviço impecável. Recomendo de olhos fechados!"</p>
+                            <p class="mt-3"><strong>— João "Metal" Silva</strong></p>
+                        </div>
+
+                        <div class="carousel-item">
+                            <p class="lead fst-italic">"A barba terapia é sensacional. Saio de lá renovado. O pessoal é super atencioso e entende de estilo como ninguém."</p>
+                            <p class="mt-3"><strong>— Pedro "Blues" Santos</strong></p>
+                        </div>
+
+                        <div class="carousel-item">
+                            <p class="lead fst-italic">"Consegui o visual moderno que eu queria! Além disso, o café é ótimo e o papo com os barbeiros é sempre de primeira."</p>
+                            <p class="mt-3"><strong>— Lucas "Jazz" Oliveira</strong></p>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#depoimentosCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#depoimentosCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Próximo</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="text-center display-5 fw-bold mb-5">✉️ Fale Conosco e Agende!</h2>
+                
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form class="p-4 border rounded shadow-sm bg-white">
+                            
+                            <div class="mb-3">
+                                <label for="nome" class="form-label">Nome Completo</label>
+                                <input type="text" class="form-control" id="nome" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">E-mail</label>
+                                <input type="email" class="form-control" id="email" required>
+                                <div id="emailHelp" class="form-text">Nunca compartilharemos seu e-mail com ninguém.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label">Mensagem / Serviço Desejado</label>
+                                <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg w-100 mt-3">Enviar Agendamento</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Barbearia Rock Style. Todos os direitos reservados. | Desenvolvido com Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fSdfKzF/nU9gA1t7wZ4KzU1C9KzKkM5jG8H4T6dFw8H4p2vI" crossorigin="anonymous"></script>
+</body>
+</html>

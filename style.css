@@ -1,0 +1,77 @@
+/*
+    Estilos Customizados para Barbearia Rock Style
+    Usando classes e variáveis do Bootstrap para customização
+*/
+
+/* 1. Variáveis de Cor (Opcional, mas útil) */
+:root {
+    --bs-primary: #dc3545; /* Vermelho/Borgonha para o Rock */
+    --bs-dark: #1a1a1a;    /* Preto Profundo */
+    --bs-body-color: #f8f9fa; /* Texto claro */
+}
+
+/* 2. Estilo do Corpo para aplicar a cor de fundo customizada */
+body {
+    background-color: var(--bs-body-bg, #f8f9fa); /* Padrão do Bootstrap */
+    padding-top: 56px; /* Para que o conteúdo não fique sob o navbar fixo */
+}
+
+/* 3. Estilo do Banner (Para o fundo da imagem) */
+.hero-banner {
+    background: url('../img/banner.jpg') no-repeat center center;
+    background-size: cover;
+    height: 75vh; /* Aumentado para melhor impacto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* 4. Cores e Estilos de Seção Customizados */
+.bg-rock {
+    background-color: var(--bs-dark) !important;
+}
+
+.text-rock-light {
+    color: var(--bs-body-color) !important;
+}
+
+.section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* 5. Estilo dos Cards de Serviço */
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(var(--bs-dark-rgb), 0.175) !important;
+}
+
+.card-title {
+    color: var(--bs-primary); /* Título em vermelho */
+}
+
+/* 6. Carousel de Depoimentos */
+.carousel-item {
+    background-color: var(--bs-dark); /* Fundo escuro */
+    padding: 4rem 1rem;
+    color: white;
+}
+
+/* 7. Botão Primário Customizado (usando a variável --bs-primary) */
+.btn-primary {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #c82333 !important; /* Um pouco mais escuro no hover */
+    border-color: #bd2130 !important;
+}
